@@ -1,0 +1,10 @@
+.git
+.github
+.idea
+.vscode
+
+target/*
+!target/spring-petclinic-4.0.0-SNAPSHOT.jar
+
+*.log
+.DS_Store
