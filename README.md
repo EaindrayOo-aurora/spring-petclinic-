@@ -1,3 +1,46 @@
+
+# Spring PetClinic – DevOps & Kubernetes GitOps Deployment
+
+## Overview
+
+This project demonstrates the containerization and deployment of the Spring PetClinic application using Docker and Kubernetes. It focuses on DevOps practices, Kubernetes YAML configurations, and GitOps-based deployment with Argo CD to manage and synchronize application resources.
+
+## Technologies Used
+
+- **Java & Spring Boot** – Application development
+- **Maven** – Build and packaging
+- **Docker** – Application containerization
+- **Kubernetes** – Container orchestration
+- **YAML** – Kubernetes resource configuration
+- **Argo CD** – GitOps continuous delivery
+- **Git & GitHub** – Version control and configuration management
+
+## Key Implementations
+
+- Built and packaged the Spring PetClinic application using Maven.
+- Created a Dockerfile to containerize the application.
+- Built and managed Docker images.
+- Created Kubernetes YAML manifests for application deployment and services.
+- Deployed and managed containerized workloads in a Kubernetes cluster.
+- Integrated Argo CD for GitOps-based application deployment and synchronization.
+- Managed application configurations through Git repositories.
+
+## Project Goals
+
+- Understand the complete application deployment workflow.
+- Gain practical experience with Docker and Kubernetes.
+- Apply DevOps principles to application deployment and management.
+- Implement GitOps practices using Argo CD.
+- Manage Kubernetes resources through declarative YAML manifests.
+
+## Project Focus
+
+**Containerization | Docker | Kubernetes | YAML Manifests | DevOps | GitOps | Argo CD**
+
+---
+
+*An end-to-end hands-on project exploring modern DevOps practices and Kubernetes-based application deployment.*
+
 # Spring PetClinic Sample Application [![Build Status](https://github.com/spring-projects/spring-petclinic/actions/workflows/maven-build.yml/badge.svg)](https://github.com/spring-projects/spring-petclinic/actions/workflows/maven-build.yml)[![Build Status](https://github.com/spring-projects/spring-petclinic/actions/workflows/gradle-build.yml/badge.svg)](https://github.com/spring-projects/spring-petclinic/actions/workflows/gradle-build.yml)
 
 [![Open in Gitpod](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io/#https://github.com/spring-projects/spring-petclinic) [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://github.com/codespaces/new?hide_repo_select=true&ref=main&repo=7517918)
@@ -179,3 +222,6 @@ For additional details, please refer to the blog post [Hello DCO, Goodbye CLA: S
 ## License
 
 The Spring PetClinic sample application is released under version 2.0 of the [Apache License](https://www.apache.org/licenses/LICENSE-2.0).
+
+
+
